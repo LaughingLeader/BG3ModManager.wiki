@@ -1,6 +1,20 @@
 Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager), important changes in the parent program will carry over to this one.  
 [Divinity Mod Manager Changelog](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/wiki/Changelog)
 
+# 1.0.3.0
+
+## Changes  
+
+* Implemented a custom updates window that can render markdown (and this changelog, but you won't see that until after this update).
+* The name column is no longer auto-resized in the active mods list if you've manually resized it.
+* The Extender Settings tab is now always visible, even if the extender isn't installed.
+* The BG3 Script Extender can now be downloaded/installed with the usual Tools button.
+
+## Fixes  
+
+* Fixed the "Download Extender" button not working ([#12](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/issues/12)).
+* Fixed startup issue when no GMCampaigns folder is available ([#13](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/issues/13)). Even though this isn't available (yet?) for BG3, this change was important to get the startup to work properly.
+
 # 1.0.2.1
 * Updated LSLib to fix pak extraction from the latest game update.
 

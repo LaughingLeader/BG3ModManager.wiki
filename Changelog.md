@@ -13,7 +13,8 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 ## Fixes  
 
 * Fixed the "Download Extender" button not working ([#12](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/issues/12)).
-* Fixed startup issue when no GMCampaigns folder is available ([#13](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/issues/13)). Even though this isn't available (yet?) for BG3, this change was important to get the startup to work properly.
+* Fixed startup issue when no GMCampaigns folder is available ([#13](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/issues/13)).
+Even though this isn't available (yet?) for BG3, this change was important to get startup to work properly.
 
 # 1.0.2.1
 * Updated LSLib to fix pak extraction from the latest game update.

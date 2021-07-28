@@ -5,10 +5,11 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 
 ## Changes  
 
-* Implemented a custom updates window that can render markdown (and this changelog, but you won't see that until after this update).
+* Implemented a custom update window that can render markdown (and this changelog, but you won't see that until after this update).
 * The name column is no longer auto-resized in the active mods list if you've manually resized it.
 * The Extender Settings tab is now always visible, even if the extender isn't installed.
 * The BG3 Script Extender can now be downloaded/installed with the usual Tools button.
+* Updated version display to support the new uint64 change for version numbers.
 
 ## Fixes  
 

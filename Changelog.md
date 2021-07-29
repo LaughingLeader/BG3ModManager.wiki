@@ -1,6 +1,14 @@
 Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager), important changes in the parent program will carry over to this one.  
 [Divinity Mod Manager Changelog](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/wiki/Changelog)
 
+# 1.0.3.1
+
+## Changes  
+
+* Updated profile loading to reflect the new Patch 5 changes (profile5.lsb, playerProfiles5.lsb).
+* Updated modsettings.lsx template for the new Patch 5 changes (Version64 for instance).
+* Mods whose version is 1 or 268435456 (old 1.0.0.0 value) will now be exported with 36028797018963968 (new format's value). Might fix some things, or be completely inconsequential.
+
 # 1.0.3.0
 
 ## Changes  

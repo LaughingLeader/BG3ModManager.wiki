@@ -5,7 +5,8 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 
 ## Changes  
 
-* Fix for the active profile export error. Larian changed the player profile file again to playerProfile6.lsf this time.
+* Fix for the active profile export error.
+  * Larian changed the player profile file again to playerprofiles6.lsf for Patch 6, so new folder setups are lacking the previous playerprofiles.lsb or playerprofiles5.lsb.
 
 # 1.0.4.0
 

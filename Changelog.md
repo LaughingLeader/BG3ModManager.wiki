@@ -6,6 +6,7 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 ## Changes  
 
 * Fix for the wrong node name being checked when loading mod versions (Version->Version64).
+* Fix for the "active profile" not being saved.
 * Tweak to make sure profile6.lsf is loaded when loading profiles (new Patch6 profile file, otherwise the previous ones are checked).
 * Disabled some unused settings for BG3 (GM-related).
 * Disabled the "Mods Require the Script Extender" warning, due to it not being quite ready yet for Patch 6.

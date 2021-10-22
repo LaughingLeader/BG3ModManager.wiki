@@ -1,6 +1,15 @@
 Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager), important changes in the parent program will carry over to this one.  
 [Divinity Mod Manager Changelog](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/wiki/Changelog)
 
+# 1.0.5.0
+
+## Changes  
+
+* Fix for the wrong node name being checked when loading mod versions (Version->Version64).
+* Tweak to make sure profile6.lsf is loaded when loading profiles (new Patch6 profile file, otherwise the previous ones are checked).
+* Disabled some unused settings for BG3 (GM-related).
+* Disabled the "Mods Require the Script Extender" warning, due to it not being quite ready yet for Patch 6.
+
 # 1.0.4.1
 
 ## Changes  

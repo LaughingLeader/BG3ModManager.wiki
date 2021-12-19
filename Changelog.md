@@ -1,6 +1,12 @@
 Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager), important changes in the parent program will carry over to this one.  
 [Divinity Mod Manager Changelog](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/wiki/Changelog)
 
+# 1.0.5.2
+
+## Changes  
+
+* Quick tweak to support mods using the id "Version" for their version node (technically a typo nowadays, since it should be "Version64").
+
 # 1.0.5.1
 
 ## Changes  

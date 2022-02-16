@@ -1,6 +1,18 @@
 Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager), important changes in the parent program will carry over to this one.  
 [Divinity Mod Manager Changelog](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/wiki/Changelog)
 
+# 1.0.6.0
+
+## Changes
+
+* Updated to the latest Patch 7 changes:
+  * Larian changed Baldur Gate 3's folder from `Documents\Larian Studios\Baldur's Gate 3` to `AppData\Local\Larian Studios\Baldur's Gate 3`.
+  * The launcher preferences folder went from `AppData\Local\LarianStudios\Launcher\Settings\preferences.json` to ``AppData\Local\Larian Studios\Launcher\Settings\preferences.json`.
+* Updated various libraries.
+* Updated LSLib usage (ModPathVisitor needed a game set).
+* Load order files are now saved in the exported .zip, when exporting mod orders to an archive.
+* CTRL + S should now work in the preferences window.
+
 # 1.0.5.2
 
 ## Changes  

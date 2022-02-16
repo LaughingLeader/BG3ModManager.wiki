@@ -1,6 +1,12 @@
 Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager), important changes in the parent program will carry over to this one.  
 [Divinity Mod Manager Changelog](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/wiki/Changelog)
 
+# 1.0.6.1
+
+## Changes
+
+* Quick fix for the enter key no longer moving mods between the active or inactive list.
+
 # 1.0.6.0
 
 ## Changes

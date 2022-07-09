@@ -1,9 +1,20 @@
 Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager), important changes in the parent program will carry over to this one.  
 [Divinity Mod Manager Changelog](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/wiki/Changelog)
 
-# 1.0.6.1
+# 1.0.7.0
 
 ## Changes
+
+* Updated to the latest patch and LSLib (fixes playerProfiles errors).
+* Non-Larian mods located in the Data folder will now be visible, like regular mods.
+* Mods ending in a _number.pak (like MyMod_2022.pak) will no longer be ignored if they're not a "partial" pak (Textures_1.pak, Textures_2.pak etc).
+* Mod tooltips will now always show, even if the mod description is empty.
+* Mods can now be "imported" by file (.pak), which essentially just copies them to the documents mods folder.
+* Fixed line breaks in certain settings tooltips being displayed as `&#x0a;`.
+* Disabled the first mod in the active mod list always being selected. This was initially done so you could easily nagivate with a keyboard, but simply pressing tab (or left/right) will shift focus to a list, and allow arrow key navigation.  
+  * Pressing the up or down arrow keys, when no mods are selected, will now select the first item in the active list.
+
+# 1.0.6.1
 
 * Quick fix for the enter key no longer moving mods between the active or inactive list.
 

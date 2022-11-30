@@ -1,6 +1,14 @@
 Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager), important changes in the parent program will carry over to this one.  
 [Divinity Mod Manager Changelog](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/wiki/Changelog)
 
+# 1.0.7.1
+
+## Changes
+
+* Fixed importing zips failing with the "Cannot determine compressed stream type" error.
+* Fixed .zip files not being visible in the Import Mods dialog window for "All formats".
+* Fixed .json files in mod zips being imported as load orders, when running the File -> Import Mods command.
+
 # 1.0.7.0
 
 ## Changes

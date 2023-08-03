@@ -5,6 +5,14 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 
 ## Changes
 
+* Made only the main Larian campaign mod display in the Campaign selection box.
+* Fixed dependencies of the main campaign getting added to the load order, which could result in issues.
+* Add automatic migration for past profiles from the old campaign mod Gustav to GustavDev (Main).
+
+# 1.0.8.0
+
+## Changes
+
 * Updated lslib to the latest release (1.18.0).
 * Updated to the lastest upstream (Divinity Mod Manager).
 * Fixed keybindings not being visible.

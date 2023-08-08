@@ -9,9 +9,11 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 * Added support for rearranging override mods that also include their own metadata / files.
 * Added a "Save Window Settings" option to the preferences window.
 * Added a "Skip Launcher" option to the preferences window (defaults to being enabled), in lieue of Hotfix #2 forcing the launcher open when opening the game exe.
-* Fixed the DX11 setting not actually being implemented.
 * Added a dialog window to set the game installation directory if the mod manager is unable to find it through Steam/GoG.
 * Added a warning if the game data folder is not correctly set.
+* Imported mods no longer require a refresh to be visible.
+* Fixed the DX11 setting not actually being implemented.
+* Fixed an issue where deleted mods weren't being removed from the UI.
 
 
 # 1.0.8.1

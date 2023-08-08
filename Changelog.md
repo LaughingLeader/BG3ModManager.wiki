@@ -1,6 +1,19 @@
 Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager), important changes in the parent program will carry over to this one.  
 [Divinity Mod Manager Changelog](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/wiki/Changelog)
 
+# 1.0.9.0
+
+## Changes
+
+* Added support for displaying override mods (.paks that ony override files and have no metadata).
+* Added support for rearranging override mods that also include their own metadata / files.
+* Added a "Save Window Settings" option to the preferences window.
+* Added a "Skip Launcher" option to the preferences window (defaults to being enabled), in lieue of Hotfix #2 forcing the launcher open when opening the game exe.
+* Fixed the DX11 setting not actually being implemented.
+* Added a dialog window to set the game installation directory if the mod manager is unable to find it through Steam/GoG.
+* Added a warning if the game data folder is not correctly set.
+
+
 # 1.0.8.1
 
 ## Changes

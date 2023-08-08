@@ -14,6 +14,7 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 * Imported mods no longer require a refresh to be visible.
 * Fixed the DX11 setting not actually being implemented.
 * Fixed an issue where deleted mods weren't being removed from the UI.
+* Fixed (Definitive Edition) being visible in mod tooltips.
 
 
 # 1.0.8.1

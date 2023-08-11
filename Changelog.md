@@ -6,7 +6,7 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 ## Changes
 
 * Removed the Tools -> Download Script Extender option (outdated currently).
-* The seleced profile will now always default to "Public", since other profiles don't work since early access (this carried over to release).
+* The selected profile will now always default to "Public", since other profiles don't work since early access (this carried over to release).
 * If the game data folder is still not found, the campaign data should default to the GustavDev entry in "IgnoredMods.json".
 * The "Save Window Location" preferences option is now disabled by default, due to some specific monitor setuping having an issue.  This can be altered in `Data\settings.json` if it needs to be changed externally.
 * Added a hint for the `-continueGame` launch param, under Preferences -> Advanced. This game launch param makes the game load your last save automatically.

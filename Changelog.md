@@ -1,6 +1,18 @@
 Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager), important changes in the parent program will carry over to this one.  
 [Divinity Mod Manager Changelog](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/wiki/Changelog)
 
+# 1.0.9.1
+
+## Changes
+
+* Removed the Tools -> Download Script Extender option (outdated currently).
+* The seleced profile will now always default to "Public", since other profiles don't work since early access (this carried over to release).
+* If the game data folder is still not found, the campaign data should default to the GustavDev entry in "IgnoredMods.json".
+* The "Save Window Location" preferences option is now disabled by default, due to some specific monitor setuping having an issue.  This can be altered in `Data\settings.json` if it needs to be changed externally.
+* Added a hint for the `-continueGame` launch param, under Preferences -> Advanced. This game launch param makes the game load your last save automatically.
+* Manually checking for updates will now display an alert to indicate that it's working.
+* Updated lslib version.
+
 # 1.0.9.0
 
 ## Changes
@@ -15,7 +27,6 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 * Fixed the DX11 setting not actually being implemented.
 * Fixed an issue where deleted mods weren't being removed from the UI.
 * Fixed (Definitive Edition) being visible in mod tooltips.
-
 
 # 1.0.8.1
 

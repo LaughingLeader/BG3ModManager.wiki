@@ -1,6 +1,17 @@
 Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager), important changes in the parent program will carry over to this one.  
 [Divinity Mod Manager Changelog](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/wiki/Changelog)
 
+# 1.0.9.2
+
+## Changes
+
+* Fixed relative file loading being relative to the current working directory, instead of relative to the exe.
+* Fixed importing 7z archives.
+* Fixed imported override mods being added to the inactive list.
+* `Public/Game/GUI/Assets/Tooltips` is now ignored as an "override" folder (ex. BagsBagsBags shouldn't be highlighted now). Additional paths can be set in IgnoredMods.json.
+* Fixed adding fallback base mod data if Data path is wrong.
+* Re-enabled Script Extender features (experimental).
+
 # 1.0.9.1
 
 ## Changes

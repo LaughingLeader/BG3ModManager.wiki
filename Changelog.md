@@ -4,6 +4,9 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 # 1.0.9.4
 
 * Fix for relative paths starting in _Lib instead of where the exe is.
+# 1.0.9.4
+
+* Fix for relative paths starting in _Lib instead of where the exe is.
 
 # 1.0.9.3
 

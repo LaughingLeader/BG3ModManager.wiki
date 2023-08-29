@@ -10,6 +10,7 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 * Fixed an issue with exporting load orders to archives that was causing the load order itself to be empty.
 * Fixed importing/exporting mods with non-standard characters in the name.
 * Override paks are now included when exporting the load order to an archive.
+* Fixed some override paks with a meta.lsx being positionable within the load order, like ImprovedUI. ImprovedUI in particular is only overwriting files, so this doesn't need to be in the load order.
 
 # 1.0.9.4
 

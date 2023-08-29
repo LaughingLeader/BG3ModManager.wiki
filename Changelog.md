@@ -1,6 +1,15 @@
 Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager), important changes in the parent program will carry over to this one.  
 [Divinity Mod Manager Changelog](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/wiki/Changelog)
 
+# 1.0.9.5
+
+* The "Script Extender" settings tab is now hidden unless the [script extender](https://github.com/Norbyte/bg3se/releases/latest) is installed.
+* Added DiceSet_04 to IgnoredMods.json (added in Patch 1).
+* Added additional GUI icon folders to ignore in IgnoredMods.json.
+* A mod's script extender requirements are now checked after importing it.
+* Fixed an issue with exporting load orders to archives that was causing the load order itself to be empty.
+* Fixed importing/exporting mods with non-standard characters in the name.
+
 # 1.0.9.4
 
 * Fix for relative paths starting in _Lib instead of where the exe is.

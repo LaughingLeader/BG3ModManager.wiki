@@ -9,6 +9,7 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 * A mod's script extender requirements are now checked after importing it.
 * Fixed an issue with exporting load orders to archives that was causing the load order itself to be empty.
 * Fixed importing/exporting mods with non-standard characters in the name.
+* Override paks are now included when exporting the load order to an archive.
 
 # 1.0.9.4
 

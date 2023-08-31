@@ -1,7 +1,7 @@
 Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager), important changes in the parent program will carry over to this one.  
 [Divinity Mod Manager Changelog](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/wiki/Changelog)
 
-# 1.0.9.5
+# 1.0.9.5 (Upcoming)
 
 * The "Script Extender" settings tab is now hidden unless the [script extender](https://github.com/Norbyte/bg3se/releases/latest) is installed.
 * Added DiceSet_04 to IgnoredMods.json (added in Patch 1).

@@ -4,7 +4,7 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 # 1.0.9.5
 
 * The "Script Extender" settings tab is now hidden unless the [script extender](https://github.com/Norbyte/bg3se/releases/latest) is installed.
-* Added DiceSet_04 to IgnoredMods.json (added in Patch 1).
+* Added DiceSet_04 to IgnoredMods.json (added in Patch 1 as a dependency of Gustav).
 * Added additional GUI icon folders to ignore in IgnoredMods.json.
 * A mod's script extender requirements are now checked after importing it.
 * Fixed an issue with exporting load orders to archives that was causing the load order itself to be empty.

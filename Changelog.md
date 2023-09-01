@@ -1,7 +1,7 @@
 Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager), important changes in the parent program will carry over to this one.  
 [Divinity Mod Manager Changelog](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/wiki/Changelog)
 
-# 1.0.9.5 (Upcoming)
+# 1.0.9.5
 
 * The "Script Extender" settings tab is now hidden unless the [script extender](https://github.com/Norbyte/bg3se/releases/latest) is installed.
 * Added DiceSet_04 to IgnoredMods.json (added in Patch 1).
@@ -16,7 +16,7 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 * Fixed launcher telemetry not being disabled when exporting a load order with mods (may not be needed anymore).
 * Override mods with metadata (meaning it has a name / author etc) can be force-added to the load order by right clicking it and picking "Allow in Load Order". Generally speaking, this isn't needed, but if you want your save to track that the mod was active, this option allows that.
 * Unhandled exceptions should now display in a message box, and the log will automatically enable to save the error information. 
-* Exported load order text files will now include override mods.
+* "Export Order to Text File" will now include override mods.
 
 # 1.0.9.4
 

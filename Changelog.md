@@ -1,6 +1,11 @@
 Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager), important changes in the parent program will carry over to this one.  
 [Divinity Mod Manager Changelog](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/wiki/Changelog)
 
+# 1.0.9.6
+
+* Fixed an issue preventing dragging mods.
+* The auto-resizing of the "Name" column in the Active Mods list will now include the names in the Overrides list as well.
+
 # 1.0.9.5
 
 * The "Script Extender" settings tab is now hidden unless the [script extender](https://github.com/Norbyte/bg3se/releases/latest) is installed.

@@ -14,7 +14,7 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 * Added an option to disable warnings in the launcher about mods existing.
 * Added an option to launch the game through Steam.
 * Fixed launcher telemetry not being disabled when exporting a load order with mods (may not be needed anymore).
-* Override mods with metadata (meaning it has a name / author etc) can be force-added to the load order by right clicking it and picking "Add to Load Order". Generally speaking, this isn't needed, but if you want your save to track that the mod was active, this option allows that.
+* Override mods with metadata (meaning it has a name / author etc) can be force-added to the load order by right clicking it and picking "Allow in Load Order". Generally speaking, this isn't needed, but if you want your save to track that the mod was active, this option allows that.
 * Unhandled exceptions should now display in a message box, and the log will automatically enable to save the error information. 
 
 # 1.0.9.4

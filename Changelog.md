@@ -11,6 +11,10 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 * Fixed importing/exporting mods with non-standard characters in the name.
 * Override paks are now included when exporting the load order to an archive.
 * Fixed some override paks with a meta.lsx being positionable within the load order, like ImprovedUI. ImprovedUI in particular is only overwriting files, so this doesn't need to be in the load order.
+* Added an option to disable warnings in the launcher about mods existing.
+* Added an option to launch the game through Steam.
+* Override mods with metadata (meaning it has a name / author etc) can be force-added to the load order by right clicking it and picking "Add to Load Order". Generally speaking, this isn't needed, but if you want your save to track that the mod was active, this option allows that.
+* Unhandled exceptions should now display in a message box, and the log will automatically enable to save the error information. 
 
 # 1.0.9.4
 

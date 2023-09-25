@@ -1,6 +1,16 @@
 Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager), important changes in the parent program will carry over to this one.  
 [Divinity Mod Manager Changelog](https://github.com/LaughingLeader-DOS2-Mods/DivinityModManager/wiki/Changelog)
 
+# 1.0.9.8
+
+* Fixed the "last import directory" being reset.
+* Fixed fetching the currently installed extender version (if any).
+* Updated lslib version to allow parsing v7 files (such as saves).
+* .rar archives can now be imported.
+* Mods now display if they have a "Mod Fixer" script.
+* Mods with file overrides will now display up to 10 of those files in the mod's tooltip.
+* Added additional Script Extender settings, including a new settings tab for `ScriptExtenderUpdaterConfig.json`.
+
 # 1.0.9.7
 
 * Fixed the game closing after it's launched - Turns out it needs the "current working directory" to be in the bin folder.

@@ -10,6 +10,7 @@ Since the BG3ModManager is a fork of the [Divinity Mod Manager](https://github.c
 * Mods now display if they have a "Mod Fixer" script.
 * Mods with file overrides will now display up to 10 of those files in the mod's tooltip.
 * Added additional Script Extender settings, including a new settings tab for `ScriptExtenderUpdaterConfig.json`.
+* Preferences in the settings window will now automatically save when you make changes.
 
 # 1.0.9.7
 

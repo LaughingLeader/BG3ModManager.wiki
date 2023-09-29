@@ -8,6 +8,7 @@
 * Mods with file overrides will now display up to 10 of those files in the mod's tooltip.
 * Added additional Script Extender settings, including a new settings tab for `ScriptExtenderUpdaterConfig.json`.
 * Preferences in the settings window will now automatically save when you make changes.
+* Enabled compiler optimization (this was mistakenly disabled in release builds, but it may not have any noticeable effect).
 
 # 1.0.9.7
 

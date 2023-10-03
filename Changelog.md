@@ -3,12 +3,12 @@
 * Fixed the "last import directory" being reset.
 * Fixed fetching the currently installed extender version (if any).
 * Updated lslib version to allow parsing v7 files (such as saves).
-* .rar archives can now be imported.
+* The Import Mod option now supports importing .gzip, .rar, .tar, and .tar.gz archives, alongside .bz2, .xz, and .zst compressed files.
 * Mods now display if they have a "Mod Fixer" script.
 * Mods with file overrides will now display up to 10 of those files in the mod's tooltip.
 * Added additional Script Extender settings, including a new settings tab for `ScriptExtenderUpdaterConfig.json`.
 * Preferences in the settings window will now automatically save when you make changes.
-* Enabled compiler optimization (this was mistakenly disabled in release builds, but it may not have any noticeable effect).
+* Enabled compiler optimizations (this was mistakenly disabled in release builds, but it may not have any noticeable effect).
 
 # 1.0.9.7
 

@@ -1,3 +1,7 @@
+# 1.0.9.10
+
+* Fixed the version string not updating past the first number (ex. 5.0.0.0 when it should be 5.7.23.56).
+
 # 1.0.9.9
 
 * Fixed the Version column being empty.

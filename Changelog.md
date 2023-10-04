@@ -1,3 +1,9 @@
+# 1.0.9.9
+
+* Fixed the Version column being empty.
+* Mod tooltips (hover over the mod's name) will now display the version, whether it requires the extender, and if it's an editor project (green highlight) or override mod.
+* Fixed BG3MM relaunching in administrator mode after updating, which prevent drag & dropping files onto the window. The updater will likely open the update to 1.0.9.9 in admin mode, so restart the program afterwards.
+
 # 1.0.9.8
 
 * Fixed the "last import directory" being reset.

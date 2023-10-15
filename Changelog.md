@@ -9,7 +9,7 @@
 * Removed displaying Modes/Targets (not really needed in BG3 currently).
 * Added a new splash screen for when the mod manager is starting.
 * Duplicate mod paks are now detected, and a delete view is forced open, to display older versions of mods that should be removed. This is to help fix issues where the game resets the mod order do to having multiple paks with the same UUID.
-* The Updates tab (visible if Mod Developer Mode or the extender Developer Mode is enabled) can now immediately download the script extender when selecting a specific version. Available versions are fetched from the online manifest.
+* The Updater tab (visible if Mod Developer Mode or the extender Developer Mode is enabled) can now immediately download the script extender when selecting a specific version. Available versions are fetched from the online manifest.
 * A new command-line program has been added to a new Tools folder (Tools/Toolbox.exe). This is used to update the script extender without having to start the game.
 
 # 1.0.9.11

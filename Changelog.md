@@ -1,4 +1,4 @@
-# 1.0.10.0
+# 1.0.10.0 (Upcoming)
 
 * The Windows username path in the log is now replaced with `%USERPROFILE%`, while the local appdata path is replaced with `%LOCALAPPDATA%`. This is to obscure usernames when sharing logs.
 * Fixed the Version Generator Window defaulting to the wrong value for `1.0.0.0`.
@@ -9,6 +9,7 @@
 * Removed displaying Modes/Targets (not really needed in BG3 currently).
 * Added a new splash screen for when the mod manager is starting.
 * Duplicate mod paks are now detected, and a delete view is forced open, to display older versions of mods that should be removed. This is to help fix issues where the game resets the mod order do to having multiple paks with the same UUID.
+* Tabs in the Settings -> Preferences window now have tooltips explaining what the related file is, and you can right click them for shortcuts to the related files.
 * The Updater tab (visible if Mod Developer Mode or the extender Developer Mode is enabled) can now immediately download the script extender when selecting a specific version. Available versions are fetched from the online manifest.
 * A new command-line program has been added to a new Tools folder (Tools/Toolbox.exe). This is used to update the script extender without having to start the game.
 

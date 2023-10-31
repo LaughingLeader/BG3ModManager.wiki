@@ -1,4 +1,4 @@
-# 1.0.10.0 (Upcoming)
+# 1.0.10.0 
 
 * The Windows username path in the log is now replaced with `%USERPROFILE%`, while the local appdata path is replaced with `%LOCALAPPDATA%`. This is to obscure usernames when sharing logs.
 * Fixed the Version Generator Window defaulting to the wrong value for `1.0.0.0`.

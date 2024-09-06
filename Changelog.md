@@ -1,3 +1,12 @@
+# 1.0.11.0 
+
+## Patch 7 Support  
+
+* Updated modsettings.lsx for the latest changes.
+* Added "ModBrowser" to the list of ignored mods (this is a builtin Larian mod).
+* Fixed an issue with loading getting stuck on loading profiles.
+* Fixed the "Main" campaign not showing up in the campaign dropdown (mods no longer have a "Type", i.e. Add-on vs Adventure).
+
 # 1.0.10.0 
 
 * The Windows username path in the log is now replaced with `%USERPROFILE%`, while the local appdata path is replaced with `%LOCALAPPDATA%`. This is to obscure usernames when sharing logs.

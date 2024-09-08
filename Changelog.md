@@ -1,3 +1,14 @@
+# 1.0.11.1 
+
+* Fixed mod conflicts loading as dependencies.
+* Added a "Clear" option when right clicking textboxes.
+
+## Tooltip Changes  
+
+* Conflicting mods (going by what a mod provides in their metadata) are now displayed in tooltips (that's all for now, as this is new metadata Larian added).
+* Mods displayed under Dependencies and Conflicts in tooltips will try and fetch the mod's actual name, if that mod exists. Previously it used the name provided in the metadata, which could differ from the actual display name.
+* Dependency/conflicts in tooltips are now sorted by Base Mod > Display Name, i.e. GustavDev/Main will display at the top, and other mods below it will be sorted alphabetically.
+
 # 1.0.11.0 
 
 ## Patch 7 Support  

@@ -1,18 +1,3 @@
-# 1.0.12.0 (Upcoming)
-
-This is an update to .NET 8, which will require a new [runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-8.0.11-windows-x64-installer) (this is most likely already installed if you're using a newer version of Windows 10/11).
-
-Download the .NET 8 runtime from Microsoft here:
-[https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-8.0.11-windows-x64-installer](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-8.0.11-windows-x64-installer)
-
-## Changes 
-
-* Updated program from .NET Framework 4.8 to .NET 8.0.
-* Fixed importing orders from saves not working after Patch 7.
-  * Updated lslib to the latest version (this fixed the save parsing).
-* Fixed an issue that could arise if a mod is both a pak in the Data folder and a toolkit project. Duplicates are now detected across the Data folder and Mods folder.
-* The last exported order is now automatically saved as a separate json (`LastExported.json`), and a prompt will ask if you want to restore it if your "Current" order gets cleared.
-
 # 1.0.11.1 
 
 * Fixed mod conflicts loading as dependencies.
@@ -287,3 +272,18 @@ Even though this isn't available (yet?) for BG3, this change was important to ge
 # 1.0.0.0
 
 Initial release.
+
+# 1.0.12.0 (Upcoming)
+
+This is an update to .NET 8, which will require a new [runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-8.0.11-windows-x64-installer) (this is most likely already installed if you're using a newer version of Windows 10/11).
+
+Download the .NET 8 runtime from Microsoft here:
+[https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-8.0.11-windows-x64-installer](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-8.0.11-windows-x64-installer)
+
+## Changes 
+
+* Updated program from .NET Framework 4.8 to .NET 8.0.
+* Fixed importing orders from saves not working after Patch 7.
+  * Updated lslib to the latest version (this fixed the save parsing).
+* Fixed an issue that could arise if a mod is both a pak in the Data folder and a toolkit project. Duplicates are now detected across the Data folder and Mods folder.
+* The last exported order is now automatically saved as a separate json (`LastExported.json`), and a prompt will ask if you want to restore it if your "Current" order gets cleared.

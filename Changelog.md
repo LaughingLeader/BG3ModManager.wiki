@@ -1,4 +1,4 @@
-# 1.0.12.0 
+# 1.0.12.0 (Upcoming)
 
 This is an update to .NET 8, which will require a new [runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-8.0.11-windows-x64-installer) (this is most likely already installed if you're using a newer version of Windows 10/11).
 

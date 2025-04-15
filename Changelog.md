@@ -13,7 +13,7 @@ Download the .NET 8 runtime from Microsoft here:
 
 ## Fixes 
 
-* Fixed importing orders from saves not working after BG3 Patch 7.
+* Fixed importing orders from saves
   * Updated lslib to the latest version (this fixed the save parsing).
 * Fixed an issue that could arise if a mod is both a pak in the Data folder and a toolkit project. Duplicates are now detected across the Data folder and Mods folder.
 * Fixed an issue where dropping mods into an index-sorted view results in unsorted items.

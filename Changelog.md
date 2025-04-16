@@ -10,6 +10,7 @@ Download the .NET 8 runtime from Microsoft here:
 * Updated program from .NET Framework 4.8 to .NET 8.0.
 * Added BG3 Patch 8 base mods to `IgnoredMods.json`.
 * The last exported order is now automatically saved as a separate json (`LastExported.json`), and a prompt will ask if you want to restore it if your "Current" order gets cleared.
+* Swapped from GustavDev to GustavX for the "base" Larian campaign mod (this is a patch 8 change).
 
 ## Fixes 
 

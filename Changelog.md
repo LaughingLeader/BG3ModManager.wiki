@@ -1,7 +1,7 @@
 # 1.0.12.1
 
 * Fixed mods not appearing (`LSLibNative.dll` failing to load).
-* Fixed the screen reader support (still a bit WIP, but Tools -> Speak Active Order should once more).
+* Fixed screen reader support (still a bit WIP, but Tools -> Speak Active Order should once more).
 * Added PhotoMode / CrossPlatformUI to `IgnoredMods.json`.
 
 # 1.0.12.0

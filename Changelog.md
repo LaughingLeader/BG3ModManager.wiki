@@ -1,6 +1,6 @@
 # 1.0.12.1
 
-* Fixed mods not appearing (`LSLibNative.dll` failing to load). If you still get this issue, make sure you have the [C++ runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.15-windows-x64-installer) installed.
+* Fixed mods not appearing (`LSLibNative.dll` failing to load). If you still get this issue, make sure you have the [C++ runtime](https://aka.ms/vs/17/release/vc_redist.x64.exe) installed.
 * Fixed screen reader support (still a bit WIP, but Tools -> Speak Active Order should once more).
 * Added PhotoMode / CrossPlatformUI to `IgnoredMods.json`.
 

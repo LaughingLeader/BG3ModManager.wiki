@@ -1,3 +1,10 @@
+# 1.0.12.2
+
+* Fixed unintended region-locking (swapped back to previous auto-updater).
+* Added a "Tools -> Stop Speech" command to stop the "Tools -> Speak Active Order" command.
+* Tweaked application directory retrieval method, which may help proton users (needs confirmation).
+  * The directory is fetched using the current process, instead of the probing path. This shouldn't affect Windows users.
+
 # 1.0.12.1
 
 * Fixed mods not appearing (`LSLibNative.dll` failing to load). If you still get this issue, make sure you have the [C++ runtime](https://aka.ms/vs/17/release/vc_redist.x64.exe) installed.

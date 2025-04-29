@@ -1,3 +1,25 @@
+# 1.0.12.3
+
+## Changes 
+
+* Reworked script extender requirement checks. This should be more informative now.
+* Added new icons/highlights for various mod issues:
+  * Invalid UUID
+  * Missing dependencies
+  * Toolkit projects / loose mods (if colorblind support is enabled)
+* Added a colorblind support option, to display icons where otherwise a color would be used (toolkit projects).
+* Settings are now sorted alphabetically, with path settings sorted to the top.
+* When auto-sizing the Name column, icon padding is now included in the estimated width.
+* Singularly-selected mods can now be deselected with a left click (before it required CTRL + Left Click).
+
+## Fixes 
+
+* Fixed relative path for the Orders directory not working when the current working directory differs from the application path.
+  * Relative paths for the AppData path override work now.
+* Fixes subfolders being scanned when parsing paks from the Data directory.
+* Fixed the extender download highlight (Tools -> Download & Extract the Script Extender is highlighted if it's required and not installed).
+* Fixed hyperlinks not opening.
+
 # 1.0.12.2
 
 * Fixed unintended region-locking (swapped back to previous auto-updater).

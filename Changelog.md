@@ -11,6 +11,7 @@
 * Settings are now sorted alphabetically, with path settings sorted to the top.
 * When auto-sizing the Name column, icon padding is now included in the estimated width.
 * Singularly-selected mods can now be deselected with a left click (before it required CTRL + Left Click).
+* Missing dependencies now display the mods that require them.
 
 ## Fixes 
 

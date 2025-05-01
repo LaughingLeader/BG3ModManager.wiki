@@ -15,7 +15,7 @@
 * Reworked the `Steam - Skip Launcher` setting to instead create a `steam_appid.txt`, which allows you to run bg3 directly.
 * Path settings now only trigger saving when you unfocus the textbox (hit the Return/Enter key, or the Escape key, or click outside of the box).
 * Added a new `Delete ModCrashSanityCheck` option (enabled by default), which deletes the `%LOCALAPPDATA%\Larian Studios\Baldur's Gate 3\ModCrashSanityCheck` directory.
-  * This is a workaround for what appears to be a Patch 8 Hotfix 1 bug, where the presence of this folder makes the game deactive mods that appear in the in-game mod manager, despite being activated externally.
+  * This is a workaround for what appears to be a Patch 8 Hotfix 1 bug, where the presence of this folder makes the game deactivate mods that appear in the in-game mod manager, despite being activated externally.
   * If enabled, this folder will be deleted when exporting your load order.
 
 ## Fixes 

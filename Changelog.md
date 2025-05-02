@@ -1,6 +1,6 @@
 # 1.0.12.3
 
-This is currently a pre-release available here:
+This is currently a pre-release available here:  
 [https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.3](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.3)
 
 ## Changes 

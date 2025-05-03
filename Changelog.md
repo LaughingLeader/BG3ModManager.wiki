@@ -1,4 +1,16 @@
-# 1.0.12.4
+# 1.0.12.5 
+
+## Changes 
+
+* Added additional dice sets to `IgnoredMods.json`.
+* Changed "missing dependencies" icon.
+
+## Fixes 
+
+* Fixed an issue with getting the initial game exe path if not set.
+* Fixed some base mods getting detected as missing (CrossplayUI, MainUI).
+
+# 1.0.12.4 
 
 ## Changes 
 
@@ -12,7 +24,7 @@
 * Fixed an issue with imported mods not being activated if dragged into the active order.
 * Fixed dropping mods into an empty list - previously their order would get shifted incorrectly.
 
-# 1.0.12.3
+# 1.0.12.3 
 
 ## Changes 
 
@@ -44,20 +56,20 @@
 * Added support for opening paths using environment variables (ex. `%LOCALAPPDATA%`).
 * Fixed an issue with loading paks from the data folder, if you had a large amount.
 
-# 1.0.12.2
+# 1.0.12.2 
 
 * Fixed unintended region-locking (swapped back to previous auto-updater).
 * Added a "Tools -> Stop Speech" command to stop the "Tools -> Speak Active Order" command.
 * Tweaked application directory retrieval method, which may help proton users (needs confirmation).
   * The directory is fetched using the current process, instead of the probing path. This shouldn't affect Windows users.
 
-# 1.0.12.1
+# 1.0.12.1 
 
 * Fixed mods not appearing (`LSLibNative.dll` failing to load). If you still get this issue, make sure you have the [C++ runtime](https://aka.ms/vs/17/release/vc_redist.x64.exe) installed.
 * Fixed screen reader support (still a bit WIP, but Tools -> Speak Active Order should work once more).
 * Added PhotoMode / CrossPlatformUI to `IgnoredMods.json`.
 
-# 1.0.12.0
+# 1.0.12.0 
 
 This is an update to .NET 8, which will require a new [runtime](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-8.0.15-windows-x64-installer) (this is most likely already installed if you're using a newer version of Windows 10/11).
 

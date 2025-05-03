@@ -1,7 +1,18 @@
-# 1.0.12.3
+# 1.0.12.4
 
-This is currently a pre-release available here:
-[https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.3](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.3)
+## Changes 
+
+* The ModCrashSanityCheck folder is now deleted when launching the game (if `Delete ModCrashSanityCheck` is enabled).
+* Tweaked single-click deselection to better support dragging (this only matters when a single mod is selected).
+* Added new Script Extender `InsanityCheck` option for `ScriptExtenderSettings.json` - This deletes the `ModCrashSanityCheck` folder when entering the main menu.
+* Added Script Extender `Nightly` update channel.
+
+## Fixes 
+
+* Fixed an issue with imported mods not being activated if dragged into the active order.
+* Fixed dropping mods into an empty list - previously their order would get shifted incorrectly.
+
+# 1.0.12.3
 
 ## Changes 
 

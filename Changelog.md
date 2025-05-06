@@ -1,3 +1,29 @@
+# 1.0.12.6 
+
+## Changes 
+
+* A warning is displayed if BG3MM is started in admin mode.
+* Imported mods are selected (and previous selections are cleared), which should make it easier to identify what you just imported.
+* Deprecated options should be migrated when settings are loaded.
+
+### Launch Game - Action  
+
+The `Steam - Skip Launcher` and `Launch Through Steam` options have been consolidated into a new `Launch Game - Action` option.  
+This option allows you to specify how to launch the game:  
+* Default (Exe) - Run the exe directly. This will create a `steam_appid.txt` automatically, if needed.
+* Steam - Run the game through Steam, using the steam protocol.
+* Custom - Run a given file or protocol, with optional arguments. This allows you to launch the game through other means, such as through Playnite.
+
+## Fixes 
+
+* The initial update check now happens in the background.
+* Fixed override mods getting their UUIDs validated.
+* Fixed "Save Window Position" setting not immediately saving the window size/position.
+  * Made the window size/position save when resizing the window (previously it was just position and state change, like maximizing).
+  * Made the window size/position save on quit.
+  * The window will use the default size (1600x800) if no size was specified in the settings.
+* Fixed imported mods of existing entries being moved to the inactive side.
+
 # 1.0.12.5 
 
 ## Changes 

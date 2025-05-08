@@ -1,3 +1,15 @@
+# 1.0.12.7 
+
+## Fixes 
+
+* Fixed an issue with loading occasionally getting stuck at the "Building mod order list" stage.
+* Fixed restoring the saved window size/position with non-standard aspect ratios.
+* Fixed the "Override AppData Path" not being used when checking for the Script Extender.
+* Fixed an issue with settings being reset.
+* Fixed override mods being counted on the inactive side (in the selected text at the top)
+* Fixed override mods disappearing in the load order
+* Fixed deleting override mods.
+
 # 1.0.12.6 
 
 ## Changes 

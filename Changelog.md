@@ -1,4 +1,8 @@
-# 1.0.12.7 
+# 1.0.12.7  
+
+## Changes 
+
+* `ScriptExtenderSettings.json` and `ScriptExtenderUpdaterConfig.json` are now loaded when initially configuring settings on a fresh install.
 
 ## Fixes 
 

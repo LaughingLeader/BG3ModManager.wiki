@@ -1,4 +1,12 @@
-# 1.0.12.7  
+# 1.0.12.8 
+
+## Fixes 
+
+* Fixed `ScriptExtenderUpdaterConfig.json` UpdateChannel being written as a number.
+* Fixed "Open Folder in File Explorer" etc commands when right clicking the current profile.
+* Renaming an order (right click order -> Rename, enter new name, hit enter) now renames the underlying file.
+
+# 1.0.12.7 
 
 ## Changes 
 

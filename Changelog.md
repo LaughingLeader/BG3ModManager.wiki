@@ -1,3 +1,7 @@
+# 1.0.12.9 
+
+* Fixed loading if duplicate Data folder loose mods exist (like duplicate toolkit projects). This should display a warning now and continue loading.
+
 # 1.0.12.8 
 
 ## Fixes 
